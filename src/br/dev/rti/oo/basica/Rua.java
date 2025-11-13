@@ -1,3 +1,5 @@
+package br.dev.rti.oo.basica;
+
 public class Rua {
 
     public String nome;

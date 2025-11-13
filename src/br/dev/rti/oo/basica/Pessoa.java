@@ -1,3 +1,5 @@
+package br.dev.rti.oo.basica;
+
 public class Pessoa {
 
     public String nome;
@@ -6,7 +8,7 @@ public class Pessoa {
 
     @Override
     public String toString() {
-        return "Pessoa{" +
+        return "br.dev.rti.oo.basica.Pessoa{" +
                 "nome='" + nome + '\'' +
                 ", idade=" + idade +
                 '}';
